@@ -1,49 +1,42 @@
-# こんにちは、Shintaroです 👋
+# 杉本 真太郎
 
 [English](README.md) | **日本語**
 
-**コンピュータアーキテクチャ・オペレーティングシステム・組み込みシステム**
-
 公立はこだて未来大学で情報科学を学んでいる学部生です。
 
-コンピュータのハードウェアに近い領域に関心があり、特に**RISC-V、プロセッサアーキテクチャ、システムソフトウェア**に興味があります。
+## 関心領域
 
-## 🔍 現在取り組んでいること
+- コンピュータアーキテクチャ
+- プロセッサ・アクセラレータ設計
+- リコンフィギャラブルコンピューティング
+- 組み込みシステム
 
-- **RISC-V・CPU設計** — VerilogとFPGAを用いた論理回路およびプロセッサ設計の学習。
-- **バックエンド開発** — Goを用いたAPI開発、API設計およびテストの学習。
+## 現在取り組んでいること
 
-## 📦 継続的に保守しているプロジェクト
+- Verylを用いたRISC-Vプロセッサ設計
+- オープンソースEDAツールを用いたFPGA開発
+- ハードウェアのテスト・実機検証の自動化
+- 再現可能なハードウェア開発環境の構築
 
-### [Sprint Relay](https://github.com/sugimoto-blyukher/sprint-relay)
+## 使用言語
 
-人間の開発者とAIエージェントが協働するチーム向けのオープンソースプロジェクト管理システムです。
+<img src="https://skillicons.dev/icons?i=c,go,python" alt="C, Go, Python" height="48" /> <img src="./assets/hdl-icons.svg" alt="Verilog, Veryl" height="48" />
 
-AIを活用したソフトウェア開発における人間の主体性、明示的な権限付与、セキュリティ境界を重視しています。
-
-- [ソースコード](https://github.com/sugimoto-blyukher/sprint-relay)
-- [ドキュメント](https://sugimoto-blyukher.github.io/sprint-relay/)
-- [設計思想](https://github.com/sugimoto-blyukher/sprint-relay/blob/main/PHILOSOPHY.md)
-
-## 🛠 主なプロジェクト
+## 個人プロジェクト
 
 | プロジェクト | 概要 |
-| --- | --- |
-| [**Sugimotos**](https://github.com/sugimoto-blyukher/sugimotos) | OpenSBIとVirtIOデバイスを利用した、QEMUの`virt`マシン向け32ビットRISC-VモノリシックOS。**⚠️ コードの多くがAIによって生成されており、人手による検証は限定的です。** |
-| [**Kirakiraname**](https://github.com/sugimoto-blyukher/kirakiraname) | チームで参加したハッカソンにおけるバックエンド開発。 |
+|---|---|
+| [fpga-infrastructure](https://github.com/sugimoto-blyukher/fpga-infrastructure) | 再現可能なFPGA開発基盤 |
+| [project-make-riscv](https://github.com/sugimoto-blyukher/project-make-riscv) | RISC-Vプロセッサ設計プロジェクト |
+| [Sugimotos](https://github.com/sugimoto-blyukher/sugimotos) | 実験的なRV32オペレーティングシステム。コードの多くは生成AIによるもので、人手による検証は限定的 |
 
-## ⚙️ 使用技術・開発環境
+## チームプロジェクト
 
-- **プログラミング言語：** C, Go, Python, Verilog
-- **システム・ハードウェア：** Linux, RISC-V, QEMU, FPGA, ESP32
-- **バックエンド・インフラ：** Gin, FastAPI, GORM, SQLite, Docker, Proxmox VE
+| プロジェクト | 担当 | 受賞歴 |
+|---|---|---|
+| [P!CON](https://github.com/p2hacks2026/pre-05) | テックリード、バックエンド開発、アーキテクチャ設計、技術検証 | P2HACKS 2026 最優秀賞・サイボウズ賞 |
+| [Kirakiraname](https://github.com/sugimoto-blyukher/kirakiraname) | バックエンド開発 | P2HACKS 2025 CyberAgent賞 |
 
-## 🌐 外部リンク
+## 外部リンク
 
-- **個人ウェブサイト：** [sugimoto.fun](https://sugimoto.fun)
-
-## 📊 GitHub統計
-
-![](https://komarev.com/ghpvc/?username=sugimoto-blyukher&color=green)
-
-[![sugimoto-blyukher profile views](https://u8views.com/api/v1/github/profiles/143075979/views/day-week-month-total-count.svg)](https://u8views.com/github/sugimoto-blyukher)
+- 個人ウェブサイト：[sugimoto.fun](https://sugimoto.fun)
