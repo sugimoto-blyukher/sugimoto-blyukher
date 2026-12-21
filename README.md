@@ -1,48 +1,42 @@
-# Hi, I'm Shintaro 👋
+# SUGIMOTO Shintaro
 
 **English** | [日本語](README.ja.md)
 
-**Computer Architecture · Operating Systems · Embedded Systems**
+Undergraduate student at Future University Hakodate, Japan.
 
-I'm a computer science undergraduate at **Future University Hakodate**, Japan.
+## Interests
 
-I'm interested in how computers work close to the hardware, especially **RISC-V**, **processor architecture**, and **systems software**.
+- Computer Architecture
+- Processor and Accelerator Design
+- Reconfigurable Computing
+- Embedded Systems
 
-## 🔍 What I'm working on
+## Current Work
 
-- **RISC-V & CPU design** — learning digital logic and processor design with Verilog and FPGA boards.
-- **Backend development** — building APIs with Go and learning API design and testing.
+- RISC-V processor design using Veryl
+- FPGA development with open-source EDA tools
+- Automated hardware testing and validation
+- Reproducible hardware development environments
 
-## 📦 Maintained projects
+## Languages
 
-### [Sprint Relay](https://github.com/sugimoto-blyukher/sprint-relay)
+<img src="https://skillicons.dev/icons?i=c,go,python" alt="C, Go, Python" height="48" /> <img src="./assets/hdl-icons.svg" alt="Verilog, Veryl" height="48" />
 
-An open-source project management system for teams where human developers and AI agents collaborate.
-
-The project emphasizes human agency, explicit authorization, and security boundaries in AI-assisted software development.
-
-- [Source code](https://github.com/sugimoto-blyukher/sprint-relay)
-- [Documentation](https://sugimoto-blyukher.github.io/sprint-relay/)
-
-## 🛠 Selected projects
+## Personal Projects
 
 | Project | Description |
-| --- | --- |
-| [**Sugimotos**](https://github.com/sugimoto-blyukher/sugimotos) | A 32-bit RISC-V monolithic OS for QEMU's `virt` machine, using OpenSBI and VirtIO devices. **⚠️ Heavily AI-generated code with limited manual verification.** |
-| [**Kirakiraname**](https://github.com/sugimoto-blyukher/kirakiraname) | Backend development for a team hackathon project. |
+|---|---|
+| [fpga-infrastructure](https://github.com/sugimoto-blyukher/fpga-infrastructure) | Reproducible FPGA development infrastructure |
+| [project-make-riscv](https://github.com/sugimoto-blyukher/project-make-riscv) | RISC-V processor design project |
+| [Sugimotos](https://github.com/sugimoto-blyukher/sugimotos) | Experimental RV32 operating system with substantial AI-generated code and limited manual verification |
 
-## ⚙️ Tools & technologies
+## Team Projects
 
-- **Languages:** C, Go, Python, Verilog
-- **Systems & hardware:** Linux, RISC-V, QEMU, FPGA, ESP32
-- **Backend & infrastructure:** Gin, FastAPI, GORM, SQLite, Docker, Proxmox VE
+| Project | Contributions | Awards |
+|---|---|---|
+| [P!CON](https://github.com/p2hacks2026/pre-05) | Technical lead, backend development, system architecture and technical validation | P2HACKS 2026 — Grand Prize, Cybozu Award |
+| [Kirakiraname](https://github.com/sugimoto-blyukher/kirakiraname) | Backend development | P2HACKS 2025 — CyberAgent Award |
 
-## 🌐 Find me
+## Links
 
-- **Website:** [sugimoto.fun](https://sugimoto.fun)
-
-## 📊 GitHub stats
-
-![](https://komarev.com/ghpvc/?username=sugimoto-blyukher&color=green)
-
-[![sugimoto-blyukher profile views](https://u8views.com/api/v1/github/profiles/143075979/views/day-week-month-total-count.svg)](https://u8views.com/github/sugimoto-blyukher)
+- Website: [sugimoto.fun](https://sugimoto.fun)
