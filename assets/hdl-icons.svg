@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="48" viewBox="0 0 104 48">
+<title>Verilog and Veryl</title>
+<rect width="48" height="48" rx="10" fill="#242938"/>
+<rect x="56" width="48" height="48" rx="10" fill="#242938"/>
+<path d="M11 11h5v6h-5zm21 0h5v6h-5zM13 19v6h8v-6h7v6h8" fill="none" stroke="#8cc8ff" stroke-width="2" stroke-linejoin="round"/>
+<path d="M69 9l11 17L91 9M80 26l0-10" fill="none" stroke="#b1e7c8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#fff" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="9"><text x="24" y="39">Verilog</text><text x="80" y="39">Veryl</text></g>
+</svg>
